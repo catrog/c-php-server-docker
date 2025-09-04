@@ -1,0 +1,4 @@
+echo "server" > .gitignore
+echo "*.o" >> .gitignore
+echo "*.log" >> .gitignore
+echo "*.pid" >> .gitignore

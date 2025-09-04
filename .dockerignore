@@ -1,0 +1,6 @@
+*.log
+*.pid
+server
+.DS_Store
+.git
+*.o
