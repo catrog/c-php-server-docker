@@ -1,4 +1,5 @@
-FROM ubuntu:22.04
+# Use this for Apple Silicon Macs
+FROM --platform=linux/amd64 ubuntu:22.04
 
 ENV DEBIAN_FRONTEND=noninteractive
 
